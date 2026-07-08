@@ -1,0 +1,20 @@
+/**
+ * Concrete document implementation for Word files.
+ */
+public class WordDocument extends Document {
+
+    @Override
+    public void open() {
+        System.out.println("Opening Word document...");
+    }
+
+    @Override
+    public void save() {
+        System.out.println("Saving Word document...");
+    }
+
+    @Override
+    public String getType() {
+        return "Word";
+    }
+}

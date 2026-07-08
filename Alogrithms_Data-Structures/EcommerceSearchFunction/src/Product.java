@@ -1,0 +1,32 @@
+/**
+ * Product model for e-commerce search operations.
+ */
+public class Product {
+
+    private final int productId;
+    private final String productName;
+    private final String category;
+
+    public Product(int productId, String productName, String category) {
+        this.productId = productId;
+        this.productName = productName;
+        this.category = category;
+    }
+
+    public int getProductId() {
+        return productId;
+    }
+
+    public String getProductName() {
+        return productName;
+    }
+
+    public String getCategory() {
+        return category;
+    }
+
+    @Override
+    public String toString() {
+        return "Product{id=" + productId + ", name='" + productName + "', category='" + category + "'}";
+    }
+}
