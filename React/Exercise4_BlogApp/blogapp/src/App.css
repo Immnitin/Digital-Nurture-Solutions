@@ -1,0 +1,39 @@
+.App {
+  font-family: Arial, sans-serif;
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.posts-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.post-card {
+  padding: 20px;
+  border: 1px solid #e1e4e6;
+  border-radius: 6px;
+  background-color: #fafbfc;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.post-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+}
+
+.post-card h3 {
+  margin-top: 0;
+  color: #0056b3;
+  text-transform: capitalize;
+}
+
+.post-card p {
+  color: #555;
+  line-height: 1.6;
+}
